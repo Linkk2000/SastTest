@@ -1,0 +1,46 @@
+{
+  "atomCode": "SastTest",
+  "execution": {
+    "packagePath": "SastTest-jar-with-dependencies.jar",
+    "language": "java",
+    "minimumVersion": "1.8",
+    "demands": [],
+    "target": "java -jar SastTest-jar-with-dependencies.jar"
+  },
+  "input": {
+    "token": {
+      "label": "Token",
+      "default": "",
+      "placeholder": "请输入Token",
+      "type": "vuex-input",
+      "desc": "用于验证连接的Token",
+      "required": true,
+      "disabled": false,
+      "hidden": false,
+      "isSensitive": true
+    },
+    "server": {
+      "label": "SAST服务器",
+      "default": "",
+      "placeholder": "请输入SAST服务器地址",
+      "type": "vuex-input",
+      "desc": "请输入SAST服务器地址",
+      "required": true,
+      "disabled": false,
+      "hidden": false,
+      "isSensitive": false
+    }
+  },
+  "output": {
+    "httpStatus": {
+      "description": "HTTP响应状态码",
+      "type": "string",
+      "isSensitive": false
+    },
+    "responseBody": {
+      "description": "API响应内容",
+      "type": "string",
+      "isSensitive": false
+    }
+  }
+}
